@@ -1,0 +1,10 @@
+# Gradle build output
+build/
+.gradle/
+
+# IntelliJ project files
+.idea/
+*.iml
+
+# Local properties
+local.properties
